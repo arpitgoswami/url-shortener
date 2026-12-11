@@ -6,7 +6,17 @@ Every entry shows the network, the effort, the cost, the deadline and a link to 
 
 ## Live site
 
-Published with GitHub Pages: https://arpitgoswami.github.io/url-shortener/
+Published with GitHub Pages: https://arpitgoswami.github.io/airdrop-radar/
+
+## Screenshots
+
+Desktop (1360px):
+
+![Desktop view](screenshots/home-desktop.png)
+
+Mobile (414px):
+
+![Mobile view](screenshots/home-mobile.png)
 
 ## Features
 
