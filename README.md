@@ -12,11 +12,7 @@ Published with GitHub Pages: https://arpitgoswami.github.io/airdrop-radar/
 
 Desktop (1360px):
 
-![Desktop view](screenshots/home-desktop.png)
-
-Mobile (414px):
-
-![Mobile view](screenshots/home-mobile.png)
+<img width="1280" height="1280" alt="image" src="https://github.com/user-attachments/assets/b84e2a6a-9eb3-4e83-b853-9864d85533c8" />
 
 ## Features
 
